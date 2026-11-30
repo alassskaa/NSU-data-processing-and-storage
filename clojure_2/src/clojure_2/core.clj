@@ -2,11 +2,11 @@
 
 (defn- sieve [n composites]
   (if-let [factors (get composites n)]
-    (recur (inc n)
-           (reduce (fn [acc p] (update acc (+ n p) conj p))
+    (recur (inc' n)
+           (reduce (fn [acc p] (update acc (+' n p) conj p))
                    (dissoc composites n)
                    factors))
-    (lazy-seq (cons n (sieve (inc n) (assoc composites (* n n) [n]))))))
+    (lazy-seq (cons n (sieve (inc' n) (assoc composites (*' n n) [n]))))))
 
 (def primes (sieve 2 {}))
 
