@@ -1,0 +1,17 @@
+.cpcache/
+.nrepl-port
+target/
+.rebel_readline_history
+
+.calva/
+.lsp/.cache/
+.clj-kondo/.cache/
+.portal/
+
+.idea
+*.iws
+*.iml
+*.ipr
+out/
+
+.vscode/
